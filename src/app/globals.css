@@ -1,0 +1,21 @@
+﻿@import "tailwindcss";
+
+:root {
+  /* === CAFE KAYNA BRAND PALETTE (Swap these hex codes to match your logo) === */
+  --brand-bg: #FAF7F2;           /* Main page background */
+  --brand-surface: #FFFFFF;      /* Cards & drawers */
+  --brand-primary: #1E1815;      /* Primary dark tone (header/buttons/hero) */
+  --brand-accent: #B8864B;       /* Logo highlight / CTA color */
+  --brand-accent-hover: #9E703A; /* Hover state for accent buttons */
+  --brand-accent-soft: #E6C79C;  /* Light tint on dark backgrounds */
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
